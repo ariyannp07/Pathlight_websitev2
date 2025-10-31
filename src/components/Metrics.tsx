@@ -11,28 +11,28 @@ export function Metrics() {
 
   const metrics = [
     {
-      icon: Target,
-      value: '99.2%',
-      label: 'Navigation Accuracy',
-      description: 'Tested across 1000+ real-world scenarios'
-    },
-    {
-      icon: Clock,
-      value: '12+ Hours',
-      label: 'Battery Life',
-      description: 'Continuous navigation without interruption'
-    },
-    {
       icon: Users,
-      value: '500+',
-      label: 'Beta Testers',
-      description: 'Blind community members testing daily'
+      value: '7',
+      label: 'Beta participants',
+      description: 'Blind students in structured trials'
+    },
+    {
+      icon: Target,
+      value: '100%',
+      label: 'Task success',
+      description: 'Repeated navigation exercises with light cues alone'
     },
     {
       icon: Award,
-      value: '15+',
-      label: 'Awards & Grants',
-      description: 'Recognition from leading organizations'
+      value: '$15.5K',
+      label: 'Non-dilutive funding',
+      description: 'Supporting MVP development'
+    },
+    {
+      icon: Clock,
+      value: 'Jan 30, 2025',
+      label: 'Provisional patent',
+      description: 'Filed to protect core approach'
     }
   ]
 
@@ -46,11 +46,13 @@ export function Metrics() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Proven Traction & Support
+            Real results. Real people.
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Real results from real testing with the blind community, backed by leading universities 
-            and organizations that believe in our mission.
+            In structured beta trials with seven blind students, Pathlight achieved 100% task success across repeated navigation exercises — guiding users along obstacle-free paths using light cues alone.
+          </p>
+          <p className="text-lg text-gray-300 max-w-2xl mx-auto mt-4">
+            We filed a provisional patent (Jan 30, 2025) and secured $15.5K in non-dilutive funding to advance our MVP: sleek, glasses-style hardware that brings effortless awareness to everyday life.
           </p>
         </motion.div>
 
@@ -85,32 +87,14 @@ export function Metrics() {
           ))}
         </div>
 
-        {/* Press mentions */}
-        <motion.div
+        <motion.p
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.8, delay: 0.8 }}
-          className="bg-gradient-to-r from-blue-900/20 to-purple-900/20 backdrop-blur-sm rounded-2xl p-8 border border-blue-500/30"
+          className="mt-12 text-center text-gray-400"
         >
-          <h3 className="text-xl font-semibold text-white mb-6 text-center">
-            University & Organization Support
-          </h3>
-          
-          <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-gray-300 mb-2">Backed by</div>
-              <div className="text-white font-semibold">7 Leading Universities</div>
-            </div>
-            <div>
-              <div className="text-gray-300 mb-2">Including</div>
-              <div className="text-white font-semibold">Yale Tsai Accelerator</div>
-            </div>
-            <div>
-              <div className="text-gray-300 mb-2">Founded by</div>
-              <div className="text-white font-semibold">Stanford & Yale Students</div>
-            </div>
-          </div>
-        </motion.div>
+          Progress isn’t just measured in prototypes. It’s measured in confidence.
+        </motion.p>
       </div>
     </section>
   )

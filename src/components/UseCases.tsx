@@ -12,26 +12,26 @@ export function UseCases() {
   const useCases = [
     {
       icon: Navigation,
-      title: 'Independent Navigation',
-      description: 'Navigate complex environments with confidence, eyes closed',
+      title: 'Guidance that moves with you',
+      description: 'Micro-LED light cues guide motion instinctively — hands-free.',
       color: 'from-blue-500 to-blue-600'
     },
     {
       icon: Users,
-      title: 'Social Confidence',
-      description: 'Start and maintain conversations while navigating',
+      title: 'Effortless connection',
+      description: 'Social Memory recalls faces and context to ease re-introductions.',
       color: 'from-blue-600 to-blue-700'
     },
     {
       icon: Smartphone,
-      title: 'Daily Independence',
-      description: 'Complete daily tasks without sighted assistance',
+      title: 'Ambient help',
+      description: 'It doesn’t think for you; it thinks with you.',
       color: 'from-blue-700 to-blue-800'
     },
     {
       icon: Car,
-      title: 'Social Memory (Coming Soon)',
-      description: 'For sighted users: AR face recognition and conversation memory',
+      title: 'Private by design',
+      description: 'On-device processing keeps guidance fast, reliable, and secure.',
       color: 'from-blue-800 to-blue-900'
     }
   ]
@@ -46,11 +46,13 @@ export function UseCases() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Empowering the Blind Community
+            Redefining connection, one step at a time.
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Starting with the blind community, Pathlight provides independence and confidence in navigation. 
-            Plus, we're developing Social Memory for sighted users.
+            Our mission is simple: make social and spatial confidence universal. We began by empowering blind and low-vision users, and we’re building toward a world where guidance feels like instinct. Inclusivity isn’t an afterthought — it’s the design itself.
+          </p>
+          <p className="text-gray-400 italic max-w-2xl mx-auto mt-4">
+            “So no, we’re not making eyesight useless. We’re redefining the experience of seeing — so that connection doesn’t depend on sight.”
           </p>
         </motion.div>
 

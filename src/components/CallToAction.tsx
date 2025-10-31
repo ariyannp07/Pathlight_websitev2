@@ -25,20 +25,20 @@ export function CallToAction() {
   const ctaOptions = [
     {
       icon: Users,
-      title: 'For Investors',
-      description: 'Learn about our funding opportunities',
-      action: 'Contact Investors'
+      title: 'Get in Touch',
+      description: 'We’d love to hear from you.',
+      action: 'Contact Us'
     },
     {
       icon: FileText,
-      title: 'Press Inquiry',
-      description: 'Media kit and press materials',
-      action: 'Press Kit'
+      title: 'Join the Waitlist',
+      description: 'Be first to know when we launch.',
+      action: 'Join Waitlist'
     },
     {
       icon: Briefcase,
-      title: 'Partnerships',
-      description: 'Collaborate with us',
+      title: 'Partner with Us',
+      description: 'Collaborate to advance access.',
       action: 'Partner With Us'
     }
   ]
@@ -53,11 +53,10 @@ export function CallToAction() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Join the Blind Community Mission
+            Let’s move forward together.
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Be part of empowering independence for the blind community. Whether you're interested in 
-            early access, investment opportunities, or partnerships, we'd love to hear from you.
+            Whether you’re a partner, investor, or community member who believes technology should feel human — we’d love to hear from you.
           </p>
         </motion.div>
 
@@ -71,11 +70,10 @@ export function CallToAction() {
           <div className="max-w-2xl mx-auto text-center">
             <Mail className="w-16 h-16 text-blue-400 mx-auto mb-6" />
             <h3 className="text-2xl font-bold text-white mb-4">
-              Join the Blind Community Waitlist
+              Join the Waitlist
             </h3>
             <p className="text-gray-300 mb-6">
-              Be among the first blind individuals to experience confident, independent navigation. 
-              Get early access and exclusive updates.
+              Be among the first to experience guidance that feels like instinct. Get early access and updates.
             </p>
             
             <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
@@ -141,7 +139,7 @@ export function CallToAction() {
         >
           <div className="text-2xl font-bold text-white mb-4">Pathlight</div>
           <p className="text-gray-400 mb-4">
-            Making eyesight optional. Navigate life with your eyes closed.
+            Where technology meets human intuition.
           </p>
           <div className="text-gray-500 text-sm">
             © 2024 Pathlight. All rights reserved.

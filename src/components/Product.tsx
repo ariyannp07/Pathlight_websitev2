@@ -12,23 +12,23 @@ export function Product() {
   const features = [
     {
       icon: Battery,
-      title: '12+ Hour Battery',
-      description: 'All-day navigation without interruption'
-    },
-    {
-      icon: Wifi,
-      title: '5G Connectivity',
-      description: 'Real-time updates and cloud processing'
-    },
-    {
-      icon: Zap,
-      title: 'Instant Response',
-      description: 'Sub-50ms latency for real-time guidance'
+      title: 'Effortless awareness',
+      description: 'Micro-LEDs render subtle cues your eyes follow instinctively.'
     },
     {
       icon: Shield,
-      title: 'Privacy First',
-      description: 'Local processing keeps your data secure'
+      title: 'Private by design',
+      description: 'On-device processing keeps guidance fast and secure.'
+    },
+    {
+      icon: Zap,
+      title: 'Natural flow',
+      description: 'Move hands-free; add audio or haptics only when needed.'
+    },
+    {
+      icon: Wifi,
+      title: 'Seamless fit',
+      description: 'MVP as sleek, glasses-style hardware built for everyday life.'
     }
   ]
 
@@ -42,11 +42,10 @@ export function Product() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            The Product
+            About
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Premium technology that speaks for itself. Every detail engineered 
-            for seamless, eyes-closed navigation.
+            We’re building guidance that feels instinctive. Cameras understand the world; on-device AI interprets it; micro-LEDs translate that understanding into light cues. Add audio and haptics when helpful. Simple. Seamless. Natural.
           </p>
         </motion.div>
 
@@ -106,49 +105,15 @@ export function Product() {
           </motion.div>
         </div>
 
-        {/* Specs table */}
-        <motion.div
+        {/* Micro tagline */}
+        <motion.p
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.8, delay: 1 }}
-          className="mt-16 bg-gray-900/30 backdrop-blur-sm rounded-2xl p-8 border border-gray-800"
+          className="mt-12 text-center text-gray-400"
         >
-          <h3 className="text-xl font-semibold text-white mb-6 text-center">
-            Technical Specifications
-          </h3>
-          
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="space-y-4">
-              <div className="flex justify-between items-center py-3 border-b border-gray-800">
-                <span className="text-gray-300">Weight</span>
-                <span className="text-white font-semibold">45g</span>
-              </div>
-              <div className="flex justify-between items-center py-3 border-b border-gray-800">
-                <span className="text-gray-300">Battery Life</span>
-                <span className="text-white font-semibold">12+ hours</span>
-              </div>
-              <div className="flex justify-between items-center py-3 border-b border-gray-800">
-                <span className="text-gray-300">Detection Range</span>
-                <span className="text-white font-semibold">50 meters</span>
-              </div>
-            </div>
-            
-            <div className="space-y-4">
-              <div className="flex justify-between items-center py-3 border-b border-gray-800">
-                <span className="text-gray-300">Connectivity</span>
-                <span className="text-white font-semibold">5G, WiFi 6</span>
-              </div>
-              <div className="flex justify-between items-center py-3 border-b border-gray-800">
-                <span className="text-gray-300">Audio Quality</span>
-                <span className="text-white font-semibold">Spatial Audio</span>
-              </div>
-              <div className="flex justify-between items-center py-3 border-b border-gray-800">
-                <span className="text-gray-300">Water Resistance</span>
-                <span className="text-white font-semibold">IPX7</span>
-              </div>
-            </div>
-          </div>
-        </motion.div>
+          You move. Pathlight understands.
+        </motion.p>
       </div>
     </section>
   )

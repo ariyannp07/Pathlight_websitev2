@@ -11,27 +11,27 @@ export function Technology() {
 
   const techSteps = [
     {
-      icon: Radio,
-      title: 'Depth Sensing',
-      description: 'Advanced sensors map your environment in real-time',
+      icon: Cpu,
+      title: 'Ambient intelligence',
+      description: 'AI that anticipates without interrupting.',
       color: 'from-blue-500 to-blue-600'
     },
     {
-      icon: Cpu,
-      title: 'Spatial Processing',
-      description: 'AI processes spatial data to create navigation paths',
+      icon: Radio,
+      title: 'Hands-free guidance',
+      description: 'Move naturally; keep your hands available.',
       color: 'from-blue-600 to-blue-700'
     },
     {
-      icon: Volume2,
-      title: 'Audio Guidance',
-      description: 'Spatial audio provides precise directional cues',
+      icon: Brain,
+      title: 'Social Memory',
+      description: 'Remember faces and context to start conversations easily.',
       color: 'from-blue-700 to-blue-800'
     },
     {
-      icon: Brain,
-      title: 'Conversation AI',
-      description: 'Natural language processing for social interactions',
+      icon: Volume2,
+      title: 'On-device processing',
+      description: 'Fast, private, reliable.',
       color: 'from-blue-800 to-blue-900'
     }
   ]
@@ -46,11 +46,13 @@ export function Technology() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Technology Stack
+            A new language through light.
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Four core technologies working in harmony to create seamless, 
-            eyes-closed navigation experiences.
+            Pathlight uses embedded cameras and on-device AI to read your environment in real time. Micro-LEDs then project subtle, directional cues onto the eyes to guide motion — no hands, no cane, no phone.
+          </p>
+          <p className="text-lg text-gray-300 max-w-2xl mx-auto mt-4">
+            When needed, optional audio and haptics add another layer of awareness. With Social Memory, Pathlight recognizes faces and recalls previous context, making it easy to initiate conversations and re-engage with confidence.
           </p>
         </motion.div>
 
@@ -89,32 +91,15 @@ export function Technology() {
           ))}
         </div>
 
-        {/* Technical specs */}
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
+        {/* Tagline under grid */}
+        <motion.p
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.8, delay: 0.8 }}
-          className="bg-gradient-to-r from-blue-900/20 to-blue-800/20 backdrop-blur-sm rounded-2xl p-8 border border-blue-500/30"
+          className="mt-16 text-center text-gray-400"
         >
-          <h3 className="text-xl font-semibold text-white mb-6 text-center">
-            Technical Specifications
-          </h3>
-          
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center">
-              <div className="text-2xl font-bold text-blue-400 mb-2">12+ Hours</div>
-              <div className="text-gray-300">Battery Life</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl font-bold text-blue-500 mb-2">99.2%</div>
-              <div className="text-gray-300">Navigation Accuracy</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl font-bold text-blue-600 mb-2">50m</div>
-              <div className="text-gray-300">Detection Range</div>
-            </div>
-          </div>
-        </motion.div>
+          Technology shouldn’t demand your attention. It should expand it.
+        </motion.p>
       </div>
     </section>
   )

@@ -18,17 +18,17 @@ export function Vision() {
           className="space-y-8"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white leading-tight">
-            Built for the blind community first.
-            <br />
-            <span className="text-blue-400">
-              Designed for independence and confidence.
-            </span>
+            Built from empathy. Designed for ease.
           </h2>
           
           <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Pathlight represents a fundamental shift in assistive technology. 
-            Instead of relying on visual cues, we're building a world where spatial awareness 
-            and audio guidance empower blind individuals to navigate independently with confidence.
+            Pathlight began with a simple question: what if guidance felt natural? Not robotic or intrusive — but personal, instinctive, human.
+          </p>
+          <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+            We reimagined mobility and conversation together. The result is a headset that doesn’t just detect obstacles; it understands your surroundings and communicates through light, sound, and touch in ways that feel effortless. We’re not here to reinvent vision. We’re here to remove friction — so you can move, meet, and belong without hesitation.
+          </p>
+          <p className="text-gray-400 italic max-w-3xl mx-auto">
+            Technology that feels human.
           </p>
         </motion.div>
       </div>

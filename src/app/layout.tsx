@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Pathlight - Empowering the Blind Community',
-  description: 'Smart glasses that empower the blind community with confident, independent navigation. Plus Social Memory for sighted users.',
+  title: 'Pathlight — Where Technology Meets Human Intuition',
+  description: 'An AI navigation headset for blind/low-vision users. Guidance that feels like second nature. “It doesn’t think for you; it thinks with you.”',
   keywords: ['assistive technology', 'blind navigation', 'smart glasses', 'accessibility', 'blind community', 'spatial audio', 'AI navigation', 'social memory', 'face recognition'],
   authors: [{ name: 'Pathlight Team' }],
   creator: 'Pathlight',
@@ -18,8 +18,8 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'Pathlight - Empowering the Blind Community',
-    description: 'Smart glasses that empower the blind community with confident, independent navigation. Plus Social Memory for sighted users.',
+    title: 'Pathlight — Where Technology Meets Human Intuition',
+    description: 'An AI navigation headset for blind/low-vision users. Guidance that feels like second nature.',
     url: 'https://pathlightproj.com',
     siteName: 'Pathlight',
     locale: 'en_US',
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'Pathlight - Empowering the Blind Community',
-    description: 'Smart glasses that empower the blind community with confident, independent navigation. Plus Social Memory for sighted users.',
+    title: 'Pathlight — Where Technology Meets Human Intuition',
+    description: 'Guidance that feels like second nature.'
   },
   robots: {
     index: true,

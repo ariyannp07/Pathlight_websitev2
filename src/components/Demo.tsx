@@ -19,11 +19,10 @@ export function Demo() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Designed for Blind Navigation
+            See how it feels.
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            See how Pathlight transforms navigation challenges for the blind community 
-            into confident, independent mobility experiences.
+            Guidance should be simple, seamless, instinctive. Here’s how Pathlight turns awareness into confidence.
           </p>
         </motion.div>
 
@@ -38,29 +37,29 @@ export function Demo() {
           >
             <div className="flex items-center justify-center mb-6">
               <Eye className="w-8 h-8 text-gray-400 mr-3" />
-              <h3 className="text-xl font-semibold text-gray-300">Current Challenges</h3>
+              <h3 className="text-xl font-semibold text-gray-300">Without Pathlight</h3>
             </div>
             
             {/* Demo placeholder */}
             <div className="aspect-video bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl flex items-center justify-center mb-6">
               <div className="text-center">
                 <Play className="w-16 h-16 text-gray-500 mx-auto mb-4" />
-                <p className="text-gray-400">Limited independence</p>
+                <p className="text-gray-400">Interruptive. Hands busy. Social friction.</p>
               </div>
             </div>
             
             <ul className="space-y-3 text-gray-300">
               <li className="flex items-center">
                 <div className="w-2 h-2 bg-red-500 rounded-full mr-3" />
-                Reliance on sighted assistance
+                Reliance on constant assistance
               </li>
               <li className="flex items-center">
                 <div className="w-2 h-2 bg-red-500 rounded-full mr-3" />
-                Limited mobility confidence
+                Cognitive load and uncertainty
               </li>
               <li className="flex items-center">
                 <div className="w-2 h-2 bg-red-500 rounded-full mr-3" />
-                Navigation anxiety and uncertainty
+                Hard to initiate or rejoin conversations
               </li>
             </ul>
           </motion.div>
@@ -74,7 +73,7 @@ export function Demo() {
           >
             <div className="flex items-center justify-center mb-6">
               <EyeOff className="w-8 h-8 text-blue-400 mr-3" />
-              <h3 className="text-xl font-semibold text-white">Pathlight Solution</h3>
+              <h3 className="text-xl font-semibold text-white">With Pathlight</h3>
             </div>
             
             {/* Demo placeholder */}
@@ -82,22 +81,22 @@ export function Demo() {
               <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-purple-500/20 animate-pulse" />
               <div className="text-center relative z-10">
                 <Play className="w-16 h-16 text-blue-400 mx-auto mb-4" />
-                <p className="text-blue-200">Confident independence</p>
+                <p className="text-blue-200">Effortless awareness</p>
               </div>
             </div>
             
             <ul className="space-y-3 text-gray-200">
               <li className="flex items-center">
                 <div className="w-2 h-2 bg-green-500 rounded-full mr-3" />
-                Navigate independently with confidence
+                Move naturally with hands free
               </li>
               <li className="flex items-center">
                 <div className="w-2 h-2 bg-green-500 rounded-full mr-3" />
-                Real-time spatial awareness
+                Subtle light cues guide each step
               </li>
               <li className="flex items-center">
                 <div className="w-2 h-2 bg-green-500 rounded-full mr-3" />
-                Enhanced mobility and freedom
+                Social Memory eases re-introductions
               </li>
             </ul>
           </motion.div>

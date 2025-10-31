@@ -30,9 +30,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="text-4xl md:text-5xl font-bold mb-6 text-white"
         >
-          Navigate Life.
-          <br />
-          <span className="text-blue-400">Eyes Closed.</span>
+          Pathlight — where technology meets human intuition.
         </motion.h1>
 
         {/* Secondary tagline */}
@@ -42,21 +40,52 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-lg md:text-xl text-gray-300 mb-12 max-w-2xl"
         >
-          Empowering the blind community with eyes-closed navigation. 
-          Smart glasses that guide you from point A to point B with confidence and independence.
+          Move and connect freely. Guidance that feels like second nature.
         </motion.p>
 
-        {/* CTA Button */}
-        <motion.button
+        {/* CTA Buttons */}
+        <div className="flex flex-col sm:flex-row gap-4 mb-10">
+          <motion.button
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.9 }}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-gray-100 transition-all duration-300"
+          >
+            Explore Pathlight
+          </motion.button>
+          <motion.button
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 1.0 }}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white font-semibold rounded-full hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300"
+          >
+            Join the Waitlist
+          </motion.button>
+        </div>
+
+        {/* Supporting block */}
+        <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.9 }}
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.95 }}
-          className="px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white font-semibold rounded-full hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300"
+          transition={{ duration: 0.8, delay: 1.1 }}
+          className="text-base md:text-lg text-gray-300 max-w-3xl"
         >
-          Join the Waitlist
-        </motion.button>
+          We built a headset that helps blind and low-vision users navigate and socialize with confidence — hands-free and distraction-free. Cameras understand the world; on-device AI interprets it; micro-LEDs translate that understanding into gentle light cues your eyes instinctively follow. With Pathlight, guidance feels like intuition — and connection feels human again.
+        </motion.p>
+
+        {/* Homepage key line */}
+        <motion.blockquote
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 1.3 }}
+          className="mt-8 text-gray-400 italic max-w-3xl"
+        >
+          “So no, we’re not making eyesight useless. We’re redefining the experience of seeing — so that connection doesn’t depend on sight.”
+        </motion.blockquote>
       </div>
 
       {/* Scroll indicator */}
