@@ -1,144 +1,75 @@
-# Pathlight Website
+# Pathlight Wearable Concept Site
 
-A modern, high-tech website for Pathlight - smart glasses that enable eyes-closed navigation.
+[![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-## 🚀 Quick Start
+> **Historical project:** this repository preserves the final marketing-site concept for Pathlight's earlier wearable-navigation direction. Pathlight has since evolved into a voice-first email and calendar assistant. Visit [pathlightproj.com](https://pathlightproj.com) for the current product.
 
-### Prerequisites
-- Node.js 18+ installed on your computer
-- Terminal/Command Prompt access
+This is a responsive, motion-led landing page built to explain an assistive-technology hardware concept without relying on a conventional product photograph. The page moves from the product thesis through the proposed interaction model, technical approach, use cases, reported project milestones, and contact prompts.
 
-### Installation & Setup
+## What this repository demonstrates
 
-1. **Navigate to the project directory:**
-   ```bash
-   cd /Users/ariyanp/Downloads/Pathlight/Website
-   ```
+- A componentized one-page narrative built with the Next.js App Router
+- Reusable entrance and scroll-triggered transitions with Framer Motion
+- Responsive layouts and visual hierarchy implemented in Tailwind CSS
+- Structured page metadata for search and social previews
+- An interface treatment for communicating a hardware product before final media assets were available
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+The site's calls to action and waitlist form are presentation-only; there is no persistence layer or email service in this repository. Several product visuals are also stylized interface placeholders rather than recorded demos.
 
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
+## Page structure
 
-4. **Open your browser:**
-   Go to [http://localhost:3000](http://localhost:3000)
-
-## 🎨 Design Features
-
-- **Dark Mode Primary**: Sleek, tech-forward aesthetic
-- **Smooth Animations**: Framer Motion powered transitions
-- **Responsive Design**: Works perfectly on mobile, tablet, and desktop
-- **Accessibility First**: WCAG 2.1 AA compliant
-- **Modern Typography**: Inter font family
-- **Gradient Accents**: Blue to purple color scheme
-
-## 📱 Sections
-
-1. **Hero**: Animated device visualization with main tagline
-2. **Vision**: Bold statement about the future of mobility
-3. **Demo**: Comparison between traditional and Pathlight navigation
-4. **Technology**: Interactive tech stack breakdown
-5. **Product**: Device showcase with specifications
-6. **Use Cases**: Current and future applications
-7. **Metrics**: Credibility statistics and achievements
-8. **Call to Action**: Waitlist signup and contact options
-
-## 🛠️ Customization Guide
-
-### Changing Text Content
-
-**Main taglines** (Hero section):
-- File: `src/components/Hero.tsx`
-- Lines 45-50: Update the main heading
-- Lines 55-60: Update the subtitle
-
-**Vision statement**:
-- File: `src/components/Vision.tsx`
-- Lines 15-20: Update the main vision text
-
-**Company information**:
-- File: `src/app/layout.tsx`
-- Lines 8-55: Update metadata, titles, descriptions
-
-### Changing Colors
-
-**Primary colors** (in `tailwind.config.ts`):
-- Blue: `from-blue-500 to-blue-600`
-- Purple: `from-purple-500 to-purple-600`
-- Background: `bg-black`, `bg-gray-900`
-
-### Adding Real Images
-
-Replace placeholder visualizations in:
-- `src/components/Hero.tsx` (device mockup)
-- `src/components/Demo.tsx` (demo videos)
-- `src/components/Product.tsx` (product photos)
-
-### Email Integration
-
-**Waitlist form** (`src/components/CallToAction.tsx`):
-- Lines 15-25: Update form submission logic
-- Add your backend endpoint for email collection
-
-## 🚀 Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. **Sign up at [vercel.com](https://vercel.com)**
-2. **Connect your GitHub account**
-3. **Import this project**
-4. **Click "Deploy"**
-5. **Get your free URL** (e.g., `pathlight.vercel.app`)
-
-### Deploy to Netlify
-
-1. **Sign up at [netlify.com](https://netlify.com)**
-2. **Drag and drop your Website folder**
-3. **Get your free URL**
-
-### Build for Production
-
-```bash
-npm run build
-npm start
+```text
+src/
+├── app/
+│   ├── layout.tsx       # Metadata and root document shell
+│   ├── page.tsx         # Landing-page composition
+│   └── globals.css      # Global styles and animation utilities
+└── components/
+    ├── Hero.tsx         # Product thesis and primary calls to action
+    ├── Vision.tsx       # Design philosophy
+    ├── Backers.tsx      # Team and design-principle section
+    ├── Demo.tsx         # Conceptual before/after interaction
+    ├── Technology.tsx   # Proposed system explanation
+    ├── Product.tsx      # Wearable concept presentation
+    ├── UseCases.tsx     # Intended applications
+    ├── Metrics.tsx      # Project milestones reported at the time
+    └── CallToAction.tsx # Contact and waitlist UI
 ```
 
-## 📊 Performance
+## Run locally
 
-- **Lighthouse Score**: 90+ (Performance, Accessibility, SEO)
-- **Mobile First**: Responsive design
-- **Fast Loading**: Optimized images and code
-- **SEO Ready**: Meta tags, Open Graph, structured data
+### Prerequisites
 
-## 🔧 Technical Stack
+- Node.js 18 or later
+- npm
 
-- **Next.js 14**: React framework with App Router
-- **TypeScript**: Type safety
-- **Tailwind CSS**: Utility-first styling
-- **Framer Motion**: Smooth animations
-- **Lucide React**: Modern icons
+```bash
+git clone https://github.com/ariyannp07/Pathlight_websitev2.git
+cd Pathlight_websitev2
+npm ci
+npm run dev
+```
 
-## 📞 Support
+Open [http://localhost:3000](http://localhost:3000).
 
-For questions about customization or deployment:
-- Check the customization guide above
-- Review the component files for specific changes
-- All content is clearly marked and easy to modify
+## Available scripts
 
-## 🎯 Next Steps
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local Next.js development server |
+| `npm run build` | Create a production build |
+| `npm start` | Serve the production build |
+| `npm run lint` | Run the repository's Next.js lint command |
 
-1. **Add real product images** to replace placeholders
-2. **Connect email form** to your backend service
-3. **Update company information** in metadata
-4. **Add analytics** (Google Analytics, etc.)
-5. **Set up custom domain** (optional)
+## Technical notes
 
----
+- The page is intentionally split by narrative section so copy and visual treatments can evolve independently.
+- Motion is progressive enhancement: the content remains part of the normal document flow while Framer Motion controls reveal states.
+- Product imagery is rendered with CSS, icons, and gradients; the repository contains no product-photo or video assets.
+- The project does not include automated accessibility or performance test results, so this README makes no score or standards-compliance claims.
 
-**Built with ❤️ for Pathlight - Making eyesight optional.**
-# Pathlight_website
+## Project status
+
+This codebase is retained as a design and product-history artifact and is not the current Pathlight website. It is not actively developed.
